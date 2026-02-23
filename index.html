@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coming Soon</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1c1c1c);
+        background-size: 400% 400%;
+        animation: gradientMove 12s ease infinite;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+    @keyframes gradientMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    .container {
+        max-width: 650px;
+        animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .hero-img {
+        width: 100%;
+        max-width: 300px;
+        margin-bottom: 30px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    h1 span {
+        color: #00f2ff;
+    }
+
+    p {
+        font-size: 1.1rem;
+        opacity: 0.85;
+        margin-bottom: 30px;
+    }
+
+    .developer {
+        font-size: 0.95rem;
+        margin-top: 40px;
+        opacity: 0.7;
+    }
+
+    .badge {
+        display: inline-block;
+        padding: 10px 20px;
+        border: 1px solid #00f2ff;
+        border-radius: 30px;
+        margin-top: 20px;
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+        transition: 0.3s ease;
+    }
+
+    .badge:hover {
+        background-color: #00f2ff;
+        color: #000;
+        cursor: default;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+        h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Image Added Here -->
+    <img src="construction.png" alt="Under Construction" class="hero-img">
+
+    <h1>🚧 Eduroots Journeys website is <span>Under Development</span></h1>
+
+    <p>We’re working hard to launch something amazing.<br>
+    Please check back soon.</p>
+
+    <div class="badge">Launching Soon</div>
+
+    <div class="developer">
+        Developing by <strong>Stanzin Developer</strong>
+    </div>
+
+</div>
+
+</body>
+</html>
